@@ -1,7 +1,5 @@
 # cukur.in — Barbershop Booking Platform
 
-**Your haircut, your time.**
-
 cukur.in merupakan platform digital berbasis website yang dirancang untuk membantu pengguna menemukan barbershop, membandingkan harga layanan, melihat informasi antrean, dan melakukan pemesanan jadwal cukur secara online.
 
 Project ini dikembangkan sebagai prototype Minimum Viable Product (MVP) untuk memberikan pengalaman mencari dan memesan layanan barbershop secara lebih praktis.
