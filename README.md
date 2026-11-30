@@ -40,9 +40,9 @@ cukur.in hadir untuk mengatasi beberapa permasalahan yang sering dialami pelangg
 
 ## Project Links
 
-- **Landing Page:** [Insert GitHub Pages URL]
-- **Figma Prototype:** [Insert Figma Prototype URL]
-- **User Validation Form:** [Insert Google Forms URL]
+- **Landing Page:** [https://github.com/claudiarch/cukur.in_landing_page]
+- **Figma Prototype:** [https://www.figma.com/design/tnlVzreTFHzbuSt06h6fJw/cukur.in-prototype?node-id=0-1&t=vWMEfksrGPLw8jBx-1]
+- **User Validation Form:** [https://docs.google.com/forms/d/e/1FAIpQLSev4Tw3Fty7TSWHpZB1ly7fidaJDkqEj1g7wH9XoLjXMGSiIw/viewform]
 
 ## How to Access
 
